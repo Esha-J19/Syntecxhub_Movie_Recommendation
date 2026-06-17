@@ -123,7 +123,7 @@ pip install pandas numpy matplotlib scikit-learn
 Open:
 
 ```text
-Movie_Recommendation_System.ipynb
+Movie_Recommendation.ipynb
 ```
 
 and execute all cells.
